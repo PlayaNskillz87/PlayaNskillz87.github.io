@@ -1,0 +1,9 @@
+body{font-family:system-ui,sans-serif;background:#0b0b10;color:#d9e2ec;margin:0;padding:1rem;max-width:720px;margin:auto}
+h1{margin:.2rem 0}.tag{color:#8a94a6;font-size:.85rem}
+button{font-size:1rem;padding:.7rem 1rem;margin:.25rem;border-radius:10px;border:1px solid #334;background:#1b1f2a;color:#fff}
+button:disabled{opacity:.4}#pttBtn.active{background:#7a1f1f}
+.knobs{display:grid;gap:.5rem;margin:1rem 0}.knobs label{display:flex;justify-content:space-between;gap:1rem;align-items:center}
+canvas{width:100%;background:#000;border-radius:8px}
+#log{font-family:ui-monospace,monospace;font-size:.85rem;max-height:40vh;overflow:auto}
+#log li.spike{color:#f5c26b}#log li.word{color:#7fd4ff}#log li.reply{color:#b48cff}
+.sensors{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-top:.5rem}.sensors small{color:#8a94a6}#log li.sensor{color:#7dffa8}
